@@ -15,7 +15,7 @@ struct ContentView: View {
         VStack {
             Text("Total guesses: \(totalGuesses)")
                 .font(.largeTitle)
-                .fontWeight(.black)
+                .fontWeight(.bold)
             Spacer()
             VStack {
                 HStack {
